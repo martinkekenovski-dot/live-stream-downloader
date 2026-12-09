@@ -1,4 +1,4 @@
-# live-stream-downloader
+https://github.com/chandler-stimson/live-stream-downloader# live-stream-downloader
 Download M3U8 live streams to the local disk
 
 #### Content Creators
